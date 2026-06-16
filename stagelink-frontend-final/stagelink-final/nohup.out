@@ -1,0 +1,35 @@
+
+  VITE v8.0.16  ready in 2488 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.29.184.167:5173/
+
+  VITE v8.0.16  ready in 302 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.29.184.167:5173/
+
+  VITE v8.0.16  ready in 752 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.29.184.167:5173/
+23:02:40 [vite] (client) hmr update /src/index.css, /src/components/Sidebar.jsx
+23:02:45 [vite] (client) hmr update /src/index.css, /src/components/Sidebar.jsx
+23:02:52 [vite] (client) hmr update /src/index.css, /src/components/Sidebar.jsx
+23:02:57 [vite] (client) hmr update /src/index.css, /src/components/Sidebar.jsx
+23:06:18 [vite] (client) hmr update /src/index.css, /src/pages/AuthPage.jsx, /src/pages/DashboardEtudiant.jsx, /src/pages/DashboardRecruteur.jsx, /src/pages/DashboardAdmin.jsx, /src/pages/ListeOffres.jsx, /src/pages/DetailOffre.jsx, /src/components/Sidebar.jsx
+23:06:53 [vite] (client) hmr update /src/App.jsx, /src/index.css
+
+  VITE v8.0.16  ready in 294 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.29.184.167:5173/
+23:10:21 [vite] (client) hmr update /src/pages/Profil.jsx, /src/index.css
+23:10:27 [vite] (client) hmr update /src/App.jsx, /src/index.css
+23:10:33 [vite] (client) hmr update /src/App.jsx, /src/index.css
+23:10:39 [vite] (client) hmr update /src/App.jsx, /src/index.css
+
+  VITE v8.0.16  ready in 298 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.29.184.167:5173/
